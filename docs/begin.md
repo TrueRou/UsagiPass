@@ -56,6 +56,28 @@ UsagiPass 需要代理 HTTPS 流量以实现二维码页面的替换功能，故
 更多细节可参阅[这篇文章](https://zhuanlan.zhihu.com/p/675911549)，本文不再赘述
 :::
 
+::: details 安卓设备（安装为LSP模块，需要 LSPosed 框架）
+**警告！此方式来源于社区贡献，使用前请确保了解相关风险！**
+
+**本教程不对你因使用此方法而对设备、账号造成的任何损害负责！**
+
+**警告！此方式来源于社区贡献，使用前请确保了解相关风险！**
+
+**本教程不对你因使用此方法而对设备、账号造成的任何损害负责！**
+
+**警告！此方式来源于社区贡献，使用前请确保了解相关风险！**
+
+**本教程不对你因使用此方法而对设备、账号造成的任何损害负责！**
+
+1. 访问 https://github.com/RONUKUIGO/UsagiPass-LSP 的 [Releases](https://github.com/RONUKUIGO/UsagiPass-LSP) 页面，下载最新版本的 LSP 模块
+
+2. 安装 APK，在 LSPosed 里启用并勾选「微信」（有多开/多用户时逐个勾）
+
+3. 强制停止微信，重新打开
+
+4. 公众号 → 舞萌|中二 → 玩家二维码
+:::
+
 ::: details iOS 设备
 1. 下载 [https://up.turou.fun/ca.pem](https://up.turou.fun/ca.pem)。
 

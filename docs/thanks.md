@@ -18,6 +18,7 @@ outline: deep
 - AxelPLN（可乐不加冰）
 - FrZ
 - 星露
+- RONUKUIGO
 
 另外，UsagiPass 建立在许多开源项目和开发者的技术积累上，特别感谢以下开发者和相关项目：
 
